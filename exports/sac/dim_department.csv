@@ -1,0 +1,7 @@
+department_key,department_code,department_name,division
+-1,UNKNOWN,Departement inconnu,Inconnu
+1,IT,Informatique,Support
+2,MKT,Marketing,Commercial
+3,OPS,Operations,Production
+4,RH,Ressources humaines,Support
+5,VTE,Ventes,Commercial

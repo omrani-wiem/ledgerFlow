@@ -1,0 +1,302 @@
+client_key,client_id,client_name,country,segment
+-1,UNKNOWN,Client inconnu,Inconnu,Inconnu
+1,C0001,Client 0001 SARL,Allemagne,Grand compte
+2,C0002,Client 0002 SARL,Tunisie,PME
+3,C0003,Client 0003 SARL,Maroc,PME
+4,C0004,Client 0004 SARL,France,PME
+5,C0005,Client 0005 SARL,Tunisie,Public
+6,C0006,Client 0006 SARL,Italie,PME
+7,C0007,Client 0007 SARL,Allemagne,PME
+8,C0008,Client 0008 SARL,Allemagne,Grand compte
+9,C0009,Client 0009 SARL,Tunisie,PME
+10,C0010,Client 0010 SARL,France,PME
+11,C0011,Client 0011 SARL,Tunisie,PME
+12,C0012,Client 0012 SARL,Italie,PME
+13,C0013,Client 0013 SARL,France,PME
+14,C0014,Client 0014 SARL,Maroc,PME
+15,C0015,Client 0015 SARL,Tunisie,PME
+16,C0016,Client 0016 SARL,Tunisie,PME
+17,C0017,Client 0017 SARL,France,PME
+18,C0018,Client 0018 SARL,Tunisie,Grand compte
+19,C0019,Client 0019 SARL,Maroc,PME
+20,C0020,CLIENT 0020 SARL,France,Public
+21,C0021,Client 0021 SARL,Allemagne,Public
+22,C0022,Client 0022 SARL,Tunisie,PME
+23,C0023,Client 0023 SARL,Italie,PME
+24,C0024,Client 0024 SARL,Maroc,PME
+25,C0025,Client 0025 SARL,Allemagne,Grand compte
+26,C0026,Client 0026 SARL,Tunisie,Grand compte
+27,C0027,Client 0027 SARL,France,Grand compte
+28,C0028,CLIENT 0028 SARL,Tunisie,PME
+29,C0029,Client 0029 SARL,Tunisie,Grand compte
+30,C0030,Client 0030 SARL,France,PME
+31,C0031,Client 0031 SARL,Allemagne,Grand compte
+32,C0032,Client 0032 SARL,Italie,PME
+33,C0033,CLIENT 0033 SARL,Tunisie,Grand compte
+34,C0034,Client 0034 SARL,Tunisie,Public
+35,C0035,CLIENT 0035 SARL,France,PME
+36,C0036,Client 0036 SARL,Tunisie,Grand compte
+37,C0037,Client 0037 SARL,Tunisie,PME
+38,C0038,Client 0038 SARL,France,Grand compte
+39,C0039,Client 0039 SARL,Tunisie,PME
+40,C0040,Client 0040 SARL,France,Public
+41,C0041,Client 0041 SARL,Tunisie,PME
+42,C0042,Client 0042 SARL,Maroc,Public
+43,C0043,CLIENT 0043 SARL,Allemagne,Grand compte
+44,C0044,Client 0044 SARL,Tunisie,PME
+45,C0045,Client 0045 SARL,Maroc,Grand compte
+46,C0046,Client 0046 SARL,Maroc,Grand compte
+47,C0047,CLIENT 0047 SARL,Tunisie,Public
+48,C0048,Client 0048 SARL,Tunisie,PME
+49,C0049,Client 0049 SARL,France,PME
+50,C0050,CLIENT 0050 SARL,Tunisie,PME
+51,C0051,Client 0051 SARL,Tunisie,Grand compte
+52,C0052,Client 0052 SARL,Tunisie,PME
+53,C0053,Client 0053 SARL,Allemagne,PME
+54,C0054,Client 0054 SARL,France,PME
+55,C0055,Client 0055 SARL,Allemagne,PME
+56,C0056,Client 0056 SARL,Allemagne,PME
+57,C0057,Client 0057 SARL,France,Grand compte
+58,C0058,Client 0058 SARL,France,Grand compte
+59,C0059,Client 0059 SARL,Tunisie,PME
+60,C0060,Client 0060 SARL,Tunisie,PME
+61,C0061,Client 0061 SARL,France,Public
+62,C0062,Client 0062 SARL,France,PME
+63,C0063,Client 0063 SARL,France,PME
+64,C0064,CLIENT 0064 SARL,Allemagne,PME
+65,C0065,Client 0065 SARL,France,Grand compte
+66,C0066,Client 0066 SARL,France,PME
+67,C0067,Client 0067 SARL,France,Grand compte
+68,C0068,Client 0068 SARL,Tunisie,Grand compte
+69,C0069,Client 0069 SARL,Tunisie,PME
+70,C0070,Client 0070 SARL,Tunisie,Public
+71,C0071,Client 0071 SARL,Tunisie,Grand compte
+72,C0072,Client 0072 SARL,Tunisie,PME
+73,C0073,Client 0073 SARL,Maroc,PME
+74,C0074,Client 0074 SARL,Tunisie,PME
+75,C0075,Client 0075 SARL,Tunisie,PME
+76,C0076,Client 0076 SARL,Tunisie,PME
+77,C0077,Client 0077 SARL,Tunisie,Public
+78,C0078,Client 0078 SARL,France,PME
+79,C0079,Client 0079 SARL,France,PME
+80,C0080,Client 0080 SARL,Allemagne,Grand compte
+81,C0081,CLIENT 0081 SARL,France,PME
+82,C0082,Client 0082 SARL,Tunisie,Public
+83,C0083,CLIENT 0083 SARL,Maroc,Grand compte
+84,C0084,Client 0084 SARL,Tunisie,PME
+85,C0085,Client 0085 SARL,Tunisie,PME
+86,C0086,Client 0086 SARL,Tunisie,Public
+87,C0087,Client 0087 SARL,Allemagne,Grand compte
+88,C0088,Client 0088 SARL,France,Public
+89,C0089,Client 0089 SARL,Tunisie,PME
+90,C0090,Client 0090 SARL,France,Public
+91,C0091,Client 0091 SARL,Tunisie,Grand compte
+92,C0092,Client 0092 SARL,France,PME
+93,C0093,Client 0093 SARL,Tunisie,PME
+94,C0094,Client 0094 SARL,Tunisie,Grand compte
+95,C0095,Client 0095 SARL,Tunisie,PME
+96,C0096,Client 0096 SARL,France,PME
+97,C0097,Client 0097 SARL,Tunisie,Grand compte
+98,C0098,Client 0098 SARL,Tunisie,PME
+99,C0099,Client 0099 SARL,Tunisie,PME
+100,C0100,Client 0100 SARL,Italie,PME
+101,C0101,Client 0101 SARL,Maroc,PME
+102,C0102,Client 0102 SARL,France,Public
+103,C0103,Client 0103 SARL,Tunisie,Grand compte
+104,C0104,Client 0104 SARL,Italie,PME
+105,C0105,Client 0105 SARL,Allemagne,Public
+106,C0106,Client 0106 SARL,Allemagne,Public
+107,C0107,Client 0107 SARL,Tunisie,PME
+108,C0108,Client 0108 SARL,Tunisie,Grand compte
+109,C0109,Client 0109 SARL,Tunisie,PME
+110,C0110,Client 0110 SARL,Maroc,Public
+111,C0111,Client 0111 SARL,France,Grand compte
+112,C0112,Client 0112 SARL,Tunisie,Grand compte
+113,C0113,Client 0113 SARL,Tunisie,PME
+114,C0114,Client 0114 SARL,France,Public
+115,C0115,Client 0115 SARL,Tunisie,PME
+116,C0116,Client 0116 SARL,Maroc,PME
+117,C0117,Client 0117 SARL,Allemagne,PME
+118,C0118,Client 0118 SARL,Allemagne,Grand compte
+119,C0119,Client 0119 SARL,Tunisie,PME
+120,C0120,Client 0120 SARL,France,Public
+121,C0121,Client 0121 SARL,France,Grand compte
+122,C0122,Client 0122 SARL,France,PME
+123,C0123,CLIENT 0123 SARL,Tunisie,PME
+124,C0124,Client 0124 SARL,Tunisie,PME
+125,C0125,Client 0125 SARL,Tunisie,Grand compte
+126,C0126,CLIENT 0126 SARL,France,Grand compte
+127,C0127,Client 0127 SARL,Tunisie,PME
+128,C0128,CLIENT 0128 SARL,Tunisie,Grand compte
+129,C0129,Client 0129 SARL,Tunisie,PME
+130,C0130,Client 0130 SARL,France,Grand compte
+131,C0131,Client 0131 SARL,Tunisie,Public
+132,C0132,CLIENT 0132 SARL,Italie,Grand compte
+133,C0133,Client 0133 SARL,France,Grand compte
+134,C0134,Client 0134 SARL,Tunisie,Grand compte
+135,C0135,CLIENT 0135 SARL,France,PME
+136,C0136,Client 0136 SARL,Tunisie,PME
+137,C0137,Client 0137 SARL,Italie,PME
+138,C0138,Client 0138 SARL,France,PME
+139,C0139,Client 0139 SARL,Allemagne,Grand compte
+140,C0140,Client 0140 SARL,Tunisie,Grand compte
+141,C0141,CLIENT 0141 SARL,France,Public
+142,C0142,Client 0142 SARL,France,PME
+143,C0143,Client 0143 SARL,Italie,Grand compte
+144,C0144,CLIENT 0144 SARL,France,PME
+145,C0145,Client 0145 SARL,France,PME
+146,C0146,Client 0146 SARL,Tunisie,Grand compte
+147,C0147,Client 0147 SARL,Tunisie,Public
+148,C0148,Client 0148 SARL,France,Grand compte
+149,C0149,Client 0149 SARL,Tunisie,PME
+150,C0150,Client 0150 SARL,Tunisie,Grand compte
+151,C0151,Client 0151 SARL,Maroc,PME
+152,C0152,Client 0152 SARL,Maroc,Public
+153,C0153,Client 0153 SARL,Tunisie,Grand compte
+154,C0154,Client 0154 SARL,France,PME
+155,C0155,Client 0155 SARL,Tunisie,PME
+156,C0156,Client 0156 SARL,France,PME
+157,C0157,Client 0157 SARL,Tunisie,Public
+158,C0158,Client 0158 SARL,France,PME
+159,C0159,CLIENT 0159 SARL,Allemagne,Grand compte
+160,C0160,Client 0160 SARL,Allemagne,Grand compte
+161,C0161,Client 0161 SARL,Tunisie,PME
+162,C0162,Client 0162 SARL,Maroc,PME
+163,C0163,CLIENT 0163 SARL,Tunisie,Public
+164,C0164,Client 0164 SARL,Tunisie,PME
+165,C0165,Client 0165 SARL,France,PME
+166,C0166,CLIENT 0166 SARL,Tunisie,Grand compte
+167,C0167,Client 0167 SARL,Maroc,Grand compte
+168,C0168,CLIENT 0168 SARL,Maroc,Public
+169,C0169,Client 0169 SARL,Tunisie,PME
+170,C0170,Client 0170 SARL,Italie,PME
+171,C0171,Client 0171 SARL,Tunisie,PME
+172,C0172,Client 0172 SARL,France,PME
+173,C0173,Client 0173 SARL,Tunisie,PME
+174,C0174,Client 0174 SARL,Italie,PME
+175,C0175,CLIENT 0175 SARL,Tunisie,PME
+176,C0176,Client 0176 SARL,Tunisie,PME
+177,C0177,Client 0177 SARL,Tunisie,PME
+178,C0178,Client 0178 SARL,Italie,Grand compte
+179,C0179,Client 0179 SARL,Maroc,Grand compte
+180,C0180,Client 0180 SARL,Allemagne,PME
+181,C0181,Client 0181 SARL,Maroc,PME
+182,C0182,Client 0182 SARL,Maroc,PME
+183,C0183,Client 0183 SARL,France,PME
+184,C0184,Client 0184 SARL,Tunisie,PME
+185,C0185,Client 0185 SARL,Allemagne,PME
+186,C0186,Client 0186 SARL,France,PME
+187,C0187,Client 0187 SARL,Tunisie,PME
+188,C0188,Client 0188 SARL,Tunisie,PME
+189,C0189,Client 0189 SARL,Allemagne,PME
+190,C0190,Client 0190 SARL,Tunisie,PME
+191,C0191,Client 0191 SARL,Italie,Grand compte
+192,C0192,Client 0192 SARL,Tunisie,Grand compte
+193,C0193,Client 0193 SARL,Tunisie,Grand compte
+194,C0194,CLIENT 0194 SARL,Maroc,PME
+195,C0195,CLIENT 0195 SARL,Tunisie,Grand compte
+196,C0196,Client 0196 SARL,Tunisie,PME
+197,C0197,CLIENT 0197 SARL,France,PME
+198,C0198,Client 0198 SARL,Maroc,Grand compte
+199,C0199,Client 0199 SARL,Tunisie,PME
+200,C0200,Client 0200 SARL,Tunisie,PME
+201,C0201,Client 0201 SARL,Allemagne,Grand compte
+202,C0202,Client 0202 SARL,Italie,Public
+203,C0203,Client 0203 SARL,France,Public
+204,C0204,Client 0204 SARL,Tunisie,PME
+205,C0205,Client 0205 SARL,Tunisie,PME
+206,C0206,Client 0206 SARL,Tunisie,Grand compte
+207,C0207,Client 0207 SARL,Tunisie,PME
+208,C0208,Client 0208 SARL,France,Grand compte
+209,C0209,Client 0209 SARL,Tunisie,PME
+210,C0210,Client 0210 SARL,France,PME
+211,C0211,CLIENT 0211 SARL,France,PME
+212,C0212,CLIENT 0212 SARL,France,Grand compte
+213,C0213,Client 0213 SARL,Tunisie,PME
+214,C0214,Client 0214 SARL,Maroc,PME
+215,C0215,Client 0215 SARL,Allemagne,PME
+216,C0216,Client 0216 SARL,Allemagne,PME
+217,C0217,Client 0217 SARL,Tunisie,PME
+218,C0218,Client 0218 SARL,Tunisie,Grand compte
+219,C0219,Client 0219 SARL,Italie,PME
+220,C0220,Client 0220 SARL,Tunisie,Grand compte
+221,C0221,CLIENT 0221 SARL,Tunisie,Public
+222,C0222,Client 0222 SARL,France,PME
+223,C0223,Client 0223 SARL,France,PME
+224,C0224,Client 0224 SARL,Italie,Grand compte
+225,C0225,Client 0225 SARL,Tunisie,PME
+226,C0226,CLIENT 0226 SARL,Italie,PME
+227,C0227,Client 0227 SARL,Tunisie,Public
+228,C0228,Client 0228 SARL,France,Public
+229,C0229,Client 0229 SARL,France,Grand compte
+230,C0230,Client 0230 SARL,Tunisie,PME
+231,C0231,Client 0231 SARL,Tunisie,Grand compte
+232,C0232,Client 0232 SARL,Tunisie,Grand compte
+233,C0233,Client 0233 SARL,Italie,PME
+234,C0234,Client 0234 SARL,France,Grand compte
+235,C0235,Client 0235 SARL,Italie,PME
+236,C0236,Client 0236 SARL,Maroc,PME
+237,C0237,Client 0237 SARL,France,PME
+238,C0238,Client 0238 SARL,Allemagne,PME
+239,C0239,Client 0239 SARL,Tunisie,PME
+240,C0240,Client 0240 SARL,Tunisie,Grand compte
+241,C0241,CLIENT 0241 SARL,Maroc,Public
+242,C0242,Client 0242 SARL,Allemagne,PME
+243,C0243,Client 0243 SARL,Tunisie,Grand compte
+244,C0244,Client 0244 SARL,France,Public
+245,C0245,CLIENT 0245 SARL,France,PME
+246,C0246,Client 0246 SARL,Maroc,PME
+247,C0247,Client 0247 SARL,France,PME
+248,C0248,Client 0248 SARL,Tunisie,PME
+249,C0249,Client 0249 SARL,Tunisie,Grand compte
+250,C0250,Client 0250 SARL,Tunisie,PME
+251,C0251,Client 0251 SARL,France,PME
+252,C0252,Client 0252 SARL,Maroc,PME
+253,C0253,Client 0253 SARL,France,PME
+254,C0254,Client 0254 SARL,Tunisie,Public
+255,C0255,Client 0255 SARL,Tunisie,PME
+256,C0256,Client 0256 SARL,Allemagne,PME
+257,C0257,Client 0257 SARL,Maroc,PME
+258,C0258,Client 0258 SARL,Tunisie,PME
+259,C0259,Client 0259 SARL,Tunisie,PME
+260,C0260,Client 0260 SARL,France,PME
+261,C0261,Client 0261 SARL,Tunisie,PME
+262,C0262,Client 0262 SARL,Maroc,PME
+263,C0263,Client 0263 SARL,Tunisie,Grand compte
+264,C0264,Client 0264 SARL,Tunisie,Grand compte
+265,C0265,Client 0265 SARL,Italie,Grand compte
+266,C0266,Client 0266 SARL,Tunisie,Grand compte
+267,C0267,Client 0267 SARL,Tunisie,Grand compte
+268,C0268,Client 0268 SARL,Tunisie,PME
+269,C0269,CLIENT 0269 SARL,Tunisie,PME
+270,C0270,Client 0270 SARL,Tunisie,PME
+271,C0271,Client 0271 SARL,Tunisie,PME
+272,C0272,CLIENT 0272 SARL,Tunisie,Grand compte
+273,C0273,Client 0273 SARL,Tunisie,PME
+274,C0274,Client 0274 SARL,France,Grand compte
+275,C0275,Client 0275 SARL,France,Public
+276,C0276,Client 0276 SARL,Tunisie,PME
+277,C0277,Client 0277 SARL,Tunisie,Public
+278,C0278,Client 0278 SARL,France,PME
+279,C0279,Client 0279 SARL,Maroc,Public
+280,C0280,Client 0280 SARL,Maroc,PME
+281,C0281,Client 0281 SARL,Tunisie,PME
+282,C0282,Client 0282 SARL,Tunisie,PME
+283,C0283,Client 0283 SARL,Tunisie,PME
+284,C0284,Client 0284 SARL,Tunisie,PME
+285,C0285,Client 0285 SARL,France,Public
+286,C0286,Client 0286 SARL,Tunisie,Grand compte
+287,C0287,Client 0287 SARL,Tunisie,PME
+288,C0288,Client 0288 SARL,Tunisie,PME
+289,C0289,Client 0289 SARL,France,PME
+290,C0290,Client 0290 SARL,Tunisie,PME
+291,C0291,Client 0291 SARL,Maroc,Public
+292,C0292,Client 0292 SARL,Tunisie,PME
+293,C0293,Client 0293 SARL,Italie,PME
+294,C0294,CLIENT 0294 SARL,Tunisie,PME
+295,C0295,Client 0295 SARL,Maroc,PME
+296,C0296,Client 0296 SARL,Maroc,PME
+297,C0297,Client 0297 SARL,Italie,Grand compte
+298,C0298,Client 0298 SARL,Maroc,Grand compte
+299,C0299,Client 0299 SARL,Allemagne,Public
+300,C0300,Client 0300 SARL,France,Grand compte
