@@ -1,0 +1,62 @@
+# Usage :
+#   docker compose up -d postgres            # PostgreSQL seul (bases legacy, dwh, airflow)
+#   docker compose run --rm pipeline run-all # pipeline complet, sans orchestrateur
+#   docker compose up -d airflow             # Airflow : http://localhost:8080 (admin / admin)
+
+x-ledgerflow-env: &ledgerflow-env
+  LEDGERFLOW_SOURCE_URL: postgresql+psycopg2://ledger:ledger@postgres:5432/legacy
+  LEDGERFLOW_DWH_URL: postgresql+psycopg2://ledger:ledger@postgres:5432/dwh
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ledger
+      POSTGRES_PASSWORD: ledger
+      POSTGRES_DB: legacy
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ledger -d dwh"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  pipeline:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    environment:
+      <<: *ledgerflow-env
+    volumes:
+      - ./reports:/app/reports
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  airflow:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.airflow
+    command: standalone
+    environment:
+      <<: *ledgerflow-env
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://ledger:ledger@postgres:5432/airflow
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/ledgerflow/dags
+      _AIRFLOW_WWW_USER_USERNAME: admin
+      _AIRFLOW_WWW_USER_PASSWORD: admin
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/opt/ledgerflow
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:
