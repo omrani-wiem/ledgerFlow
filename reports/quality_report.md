@@ -27,9 +27,9 @@
 | `rowlevel_reconciliation_sales` | critical | OK | source=56605 chargées=55878 rejetées=727 perdues=0 inattendues=0 chargées_et_rejetées=0 |
 | `rowlevel_reconciliation_expenses` | critical | OK | source=6468 chargées=6430 rejetées=38 perdues=0 inattendues=0 chargées_et_rejetées=0 |
 | `amount_reconciliation_sales` | critical | OK | source=283,879,782.55 dwh=280,321,988.23 rejets=3,557,794.32 écart=0.00 |
-| `amount_reconciliation_expenses` | critical | OK | source=13,621,437.74 dwh=13,590,219.29 rejets=31,218.45 écart=0.00 |
-| `amount_reconciliation_budget_expense` | critical | OK | source=13,868,517.84 dwh=13,868,517.84 rejets=0.00 écart=0.00 |
-| `amount_reconciliation_budget_revenue` | critical | OK | source=281,203,751.71 dwh=281,203,751.71 rejets=0.00 écart=0.00 |
+| `amount_reconciliation_expenses` | critical | OK | source=13,621,437.74 dwh=13,590,219.29 rejets=31,218.45 écart=-0.00 |
+| `amount_reconciliation_budget_expense` | critical | OK | source=13,868,517.84 dwh=13,868,517.84 rejets=0.00 écart=-0.00 |
+| `amount_reconciliation_budget_revenue` | critical | OK | source=281,203,751.71 dwh=281,203,751.71 rejets=0.00 écart=-0.00 |
 | `reject_rate_sales` | critical | OK | 1.28% de rejets (seuil 5%) |
 | `reject_rate_expenses` | critical | OK | 0.59% de rejets (seuil 5%) |
 | `unknown_client_rate` | warning | OK | 0.97% de ventes sans client (seuil 3%) |

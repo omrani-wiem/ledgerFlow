@@ -141,19 +141,19 @@
     "name": "amount_reconciliation_expenses",
     "severity": "critical",
     "passed": true,
-    "detail": "source=13,621,437.74 dwh=13,590,219.29 rejets=31,218.45 écart=0.00"
+    "detail": "source=13,621,437.74 dwh=13,590,219.29 rejets=31,218.45 écart=-0.00"
   },
   {
     "name": "amount_reconciliation_budget_expense",
     "severity": "critical",
     "passed": true,
-    "detail": "source=13,868,517.84 dwh=13,868,517.84 rejets=0.00 écart=0.00"
+    "detail": "source=13,868,517.84 dwh=13,868,517.84 rejets=0.00 écart=-0.00"
   },
   {
     "name": "amount_reconciliation_budget_revenue",
     "severity": "critical",
     "passed": true,
-    "detail": "source=281,203,751.71 dwh=281,203,751.71 rejets=0.00 écart=0.00"
+    "detail": "source=281,203,751.71 dwh=281,203,751.71 rejets=0.00 écart=-0.00"
   },
   {
     "name": "reject_rate_sales",

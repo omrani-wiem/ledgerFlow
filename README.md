@@ -109,3 +109,5 @@ reports/          derniers rapports générés
 - Chargement complet (drop/recreate) à chaque exécution ; pas de chargement incrémental ni de SCD type 2.
 - Le conteneur Airflow (`docker-compose.yml`) et le job `airflow-dag` de la CI n'ont pas été exécutés ; le DAG
   est validé syntaxiquement et le pipeline complet l'a été sur PostgreSQL 16.
+
+
