@@ -1,0 +1,12 @@
+# Airflow + environnement Python dédié pour LedgerFlow.
+# Les dépendances du projet (pandas, SQLAlchemy 2...) vivent dans un venv séparé pour ne pas
+# entrer en conflit avec celles d'Airflow ; le DAG appelle ce venv via LEDGERFLOW_PYTHON.
+FROM apache/airflow:2.10.4-python3.12
+
+USER airflow
+COPY --chown=airflow:root requirements.txt /tmp/requirements.txt
+RUN python -m venv /home/airflow/ledgerflow-venv \
+ && /home/airflow/ledgerflow-venv/bin/pip install --no-cache-dir -r /tmp/requirements.txt
+
+ENV LEDGERFLOW_HOME=/opt/ledgerflow \
+    LEDGERFLOW_PYTHON=/home/airflow/ledgerflow-venv/bin/python
