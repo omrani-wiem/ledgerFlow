@@ -1,0 +1,176 @@
+[
+  {
+    "name": "unique_invoice_id",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 doublon(s) sur fact_sales.invoice_id"
+  },
+  {
+    "name": "unique_expense_id",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 doublon(s) sur fact_expense.expense_id"
+  },
+  {
+    "name": "fk_fact_sales.date_key->dim_date",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_sales.product_key->dim_product",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_sales.client_key->dim_client",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_expense.date_key->dim_date",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_expense.department_key->dim_department",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_expense.supplier_key->dim_supplier",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_expense.category_key->dim_expense_category",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_budget_expense.date_key->dim_date",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_budget_expense.department_key->dim_department",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_budget_expense.category_key->dim_expense_category",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "fk_fact_budget_revenue.date_key->dim_date",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) orpheline(s)"
+  },
+  {
+    "name": "sales_quantity_positive",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) en violation"
+  },
+  {
+    "name": "sales_amounts_non_negative",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) en violation"
+  },
+  {
+    "name": "sales_margin_identity",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) en violation"
+  },
+  {
+    "name": "sales_net_matches_price_x_qty",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) en violation"
+  },
+  {
+    "name": "expense_amount_non_negative",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) en violation"
+  },
+  {
+    "name": "budget_amount_non_negative",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0 ligne(s) en violation"
+  },
+  {
+    "name": "sales_month_coverage",
+    "severity": "critical",
+    "passed": true,
+    "detail": "48/48 mois couverts"
+  },
+  {
+    "name": "rowlevel_reconciliation_sales",
+    "severity": "critical",
+    "passed": true,
+    "detail": "source=56605 chargées=55878 rejetées=727 perdues=0 inattendues=0 chargées_et_rejetées=0"
+  },
+  {
+    "name": "rowlevel_reconciliation_expenses",
+    "severity": "critical",
+    "passed": true,
+    "detail": "source=6468 chargées=6430 rejetées=38 perdues=0 inattendues=0 chargées_et_rejetées=0"
+  },
+  {
+    "name": "amount_reconciliation_sales",
+    "severity": "critical",
+    "passed": true,
+    "detail": "source=283,879,782.55 dwh=280,321,988.23 rejets=3,557,794.32 écart=0.00"
+  },
+  {
+    "name": "amount_reconciliation_expenses",
+    "severity": "critical",
+    "passed": true,
+    "detail": "source=13,621,437.74 dwh=13,590,219.29 rejets=31,218.45 écart=0.00"
+  },
+  {
+    "name": "amount_reconciliation_budget_expense",
+    "severity": "critical",
+    "passed": true,
+    "detail": "source=13,868,517.84 dwh=13,868,517.84 rejets=0.00 écart=0.00"
+  },
+  {
+    "name": "amount_reconciliation_budget_revenue",
+    "severity": "critical",
+    "passed": true,
+    "detail": "source=281,203,751.71 dwh=281,203,751.71 rejets=0.00 écart=0.00"
+  },
+  {
+    "name": "reject_rate_sales",
+    "severity": "critical",
+    "passed": true,
+    "detail": "1.28% de rejets (seuil 5%)"
+  },
+  {
+    "name": "reject_rate_expenses",
+    "severity": "critical",
+    "passed": true,
+    "detail": "0.59% de rejets (seuil 5%)"
+  },
+  {
+    "name": "unknown_client_rate",
+    "severity": "warning",
+    "passed": true,
+    "detail": "0.97% de ventes sans client (seuil 3%)"
+  }
+]
