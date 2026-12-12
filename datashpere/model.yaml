@@ -1,0 +1,119 @@
+# Modèle sémantique LedgerFlow, exprimé avec les concepts SAP Datasphere :
+#   Dimension (avec hiérarchies) / Fact (avec associations et mesures) / Analytic Model / Variables.
+# Il est validé contre le schéma réel du Data Warehouse (python -m ledgerflow model) :
+# toute colonne, clé ou association déclarée ici doit exister ; toute clé étrangère du schéma
+# doit avoir son association. Ce n'est pas un fichier importable dans Datasphere : c'est la
+# spécification à rejouer dans l'éditeur de modèles (voir docs/migration_analysis.md).
+space: LEDGERFLOW_FIN
+description: Reporting financier (ventes, dépenses, budgets) migré depuis un système décisionnel legacy
+
+dimensions:
+  dim_date:
+    label: Temps
+    key: date_key
+    attributes: [full_date, year, quarter, month, month_name, year_month, day_of_week, is_month_end]
+    hierarchies:
+      - {name: Calendrier, levels: [year, quarter, year_month, full_date]}
+  dim_product:
+    label: Produit
+    key: product_key
+    attributes: [product_id, product_label, category, unit_cost, list_price]
+    hierarchies:
+      - {name: Catalogue, levels: [category, product_label]}
+  dim_client:
+    label: Client
+    key: client_key
+    attributes: [client_id, client_name, country, segment]
+    hierarchies:
+      - {name: Geographie, levels: [country, client_name]}
+  dim_department:
+    label: Departement
+    key: department_key
+    attributes: [department_code, department_name, division]
+    hierarchies:
+      - {name: Organisation, levels: [division, department_name]}
+  dim_supplier:
+    label: Fournisseur
+    key: supplier_key
+    attributes: [supplier_id, supplier_name, country]
+    hierarchies: []
+  dim_expense_category:
+    label: Categorie de depense
+    key: category_key
+    attributes: [category_name]
+    hierarchies: []
+
+facts:
+  fact_sales:
+    label: Ventes
+    grain: ligne de facture
+    associations:
+      - {dimension: dim_date, column: date_key}
+      - {dimension: dim_product, column: product_key}
+      - {dimension: dim_client, column: client_key}
+    measures:
+      quantity: {column: quantity, aggregation: SUM}
+      gross_revenue: {column: gross_amount, aggregation: SUM}
+      net_revenue: {column: net_amount, aggregation: SUM}
+      cogs: {column: cogs_amount, aggregation: SUM}
+      margin: {column: margin_amount, aggregation: SUM}
+  fact_expense:
+    label: Depenses
+    grain: ligne de depense
+    associations:
+      - {dimension: dim_date, column: date_key}
+      - {dimension: dim_department, column: department_key}
+      - {dimension: dim_supplier, column: supplier_key}
+      - {dimension: dim_expense_category, column: category_key}
+    measures:
+      expenses: {column: amount, aggregation: SUM}
+  fact_budget_expense:
+    label: Budget de depenses
+    grain: mois x departement x categorie
+    associations:
+      - {dimension: dim_date, column: date_key}
+      - {dimension: dim_department, column: department_key}
+      - {dimension: dim_expense_category, column: category_key}
+    measures:
+      budget_expenses: {column: budget_amount, aggregation: SUM}
+  fact_budget_revenue:
+    label: Budget de chiffre d'affaires
+    grain: mois
+    associations:
+      - {dimension: dim_date, column: date_key}
+    measures:
+      budget_revenue: {column: budget_amount, aggregation: SUM}
+
+analytic_models:
+  FIN_SALES:
+    label: Ventes et marge
+    fact: fact_sales
+    dimensions: [dim_date, dim_product, dim_client]
+    calculated_measures:
+      margin_pct: {formula: "margin / net_revenue", format: percent}
+      avg_discount_pct: {formula: "(gross_revenue - net_revenue) / gross_revenue", format: percent}
+    variables:
+      - {name: P_YEAR, attribute: dim_date.year, kind: single_value}
+      - {name: P_CATEGORY, attribute: dim_product.category, kind: multiple_values}
+  FIN_EXPENSES:
+    label: Depenses
+    fact: fact_expense
+    dimensions: [dim_date, dim_department, dim_supplier, dim_expense_category]
+    calculated_measures: {}
+    variables:
+      - {name: P_YEAR, attribute: dim_date.year, kind: single_value}
+      - {name: P_DEPARTMENT, attribute: dim_department.department_name, kind: multiple_values}
+  FIN_EXPENSE_BUDGET:
+    label: Depenses vs budget
+    fact: fact_budget_expense
+    dimensions: [dim_date, dim_department, dim_expense_category]
+    calculated_measures: {}
+    variables:
+      - {name: P_YEAR, attribute: dim_date.year, kind: single_value}
+  FIN_REVENUE_BUDGET:
+    label: Chiffre d'affaires vs budget
+    fact: fact_budget_revenue
+    dimensions: [dim_date]
+    calculated_measures: {}
+    variables:
+      - {name: P_YEAR, attribute: dim_date.year, kind: single_value}
